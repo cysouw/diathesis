@@ -1144,9 +1144,10 @@ The same diathesis is also attested with the resultative *frei‑* 'free'. This 
 
 #### Attested verbs {.unnumbered}
 
-- leer- : (empty a container) *buddeln, kratzen, pumpen, rauben, räumen, saugen, schaufeln, stehlen*
-- leer- : (empty by consumption) *bestellen, essen, kaufen, knabbern, löffeln, nippen, nuckeln, saufen, schlürfen, trinken*
-- frei- : (uncover) *arbeiten, fegen, klopfen, räumen, schaufeln, schneiden, wischen*
+- leer- : (empty a container) *kratzen, pumpen, räumen, schaufeln, schöpfen, schütten*
+- leer- : (empty by consumption) *bestellen, essen, fressen, kaufen, knabbern, löffeln, nuckeln, saufen, saugen, schlürfen, trinken*
+- leer- : (empty by action) *fegen, fischen, kaufen, pflücken, rauben, stehlen*
+- frei- : (uncover) *arbeiten, blasen, fegen, kehren, klopfen, kratzen, räumen, schaufeln, schieben, schneiden, spülen, wischen*
 
 #### Further examples {.unnumbered}
 
@@ -1199,8 +1200,8 @@ A second group of verbs that allow for this object exchange are verbs that descr
 
 #### Attested verbs {.unnumbered}
 
-- voll- : (fill a container) *bauen, füllen, gießen, häufen, kleben, laden, packen, pflanzen, pumpen, säen, schenken, schöpfen, schmieren, stecken, stellen, stopfen, tanken*
-- voll- : (fill a canvas) *drucken, kritzeln, malen, schreiben, sprühen, tippen, zeichnen*
+- voll- : (fill a container) *bauen, füllen, gießen, häufen, kleben, laden, legen, packen, pflanzen, pumpen, räumen, säen, schaufeln, schenken, schöpfen, schmieren, schütten, stecken, stellen, stopfen, tanken, werfen*
+- voll- : (fill a canvas) *drucken, hängen, kleckern, kritzeln, pinseln, malen, schreiben, sprühen, spritzen, streuen, tippen, zeichnen*
 
 #### Further examples {.unnumbered}
 
@@ -1569,7 +1570,7 @@ For example, the verb *nähen* 'to sew' takes an accusative object in the role o
 
 #### Attested verbs {.unnumbered}
 
-- fest- : (verbs of connection) *kitten, kleben, leimen, löten, nähen, schweißen*
+- fest- : (verbs of connection) *heften, kitten, kleben, leimen, löten, nähen, schweißen*
 - fest- : (other verbs) *bügeln, schreiben*
 
 #### Further examples {.unnumbered}
@@ -1596,7 +1597,7 @@ For example, the verb *nähen* 'to sew' takes an accusative object in the role o
 
 #### Attested verbs {.unnumbered}
 
-- weg- : (verbs of removal) *brechen, fegen, feilen, hobeln, polieren, reißen, sägen, schaben, schneiden, schleifen, streichen ('entfernen')*
+- weg- : (verbs of removal) *bürsten, fegen, feilen, hobeln, polieren, putzen, reißen, sägen, saugen, schaben, schneiden, schleifen, schrubben, streichen ('entfernen'), waschen, wischen*
 
 #### Further examples {.unnumbered}
 
@@ -1604,6 +1605,19 @@ For example, the verb *nähen* 'to sew' takes an accusative object in the role o
   Der Schreiner hat einen Kratzer aus dem Brett weggeschliffen.
 - Ich streiche den Text. \
   Ich streiche einzelne Passagen aus dem Text weg.
+
+#### Notes {.unnumbered}
+
+The same alternation is also attested with the preverbs *heraus‑*, like *schneiden, schütteln, klopfen, filtern, bohren, kämmen* [@next a,b], *herunter‑* like *hobeln, fegen, kratzen, schaben, schütteln* [@next c], but these preverbs have not yet been consistently investigated. These verbs appear to be a subset of the verbs attesed with *weg‑*.
+
+::: ex
+- Ich schneide den Stoff. \
+  Ich schneide ein Stück aus dem Stoff heraus.
+- Er schüttelte die Zigarettenschachtel.
+  Er schüttelte eine Zigarette aus der Schachtel heraus.
+- Ich hobele das Brett. \
+  Ich hobele eine Schicht vom Brett herunter.
+:::
 
 ## Symmetrical diatheses
 

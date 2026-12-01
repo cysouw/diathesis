@@ -212,26 +212,26 @@ a. Ich grabe ein Loch (für meinen Hund).
 b. Ich begrabe meinen Hund (in einem Loch).
 :::
 
-It is common that such diachronic developments lead to pairs of verbs that semantically are not related anymore [@next]. In the extreme case, the original root of the preverbal verb does not exist (anymore) in contemporary German [@nnext].
+It is common that such diachronic developments lead to pairs of verbs that semantically are not related anymore [@next]. In the extreme case, the original root of the preverbal verb does not exist (anymore) in contemporary German [@nnext]. This almost exclusively is attesed with the verbal prefixes *be/ent/er/ge/ver/zer*.
 
 ::: ex
 Preverbal verbs with existing roots (both verbal and non-verbal), but without transparent semantic relationship to this root
 
-- *anstrengen*
 - *begegnen, bekommen, benehmen, berichten, beschaffen, bestätigen, bestehen, bestimmen, bevorstehen, bewegen, beweisen*
 - *entsprechen, entwischen*
 - *ereignen, ereilen, erfahren, erhalten, erörtern, erpressen, errichten, ersparen, erstatten, erstehen, ertragen, ertrinken, erwischen, erzählen, erziehen*
 - *gefallen, gehören, gestehen, geraten*
-- *überraschen*
 - *zergehen, zerlassen, zersetzen*
+- *anstrengen*
+- *überraschen*
 :::
 
 ::: ex
 Preverbal verbs with non-existing verbal roots in contemporary German
 
-- *gebären, gebühren, gedeihen, gelingen, genesen, geschehen, gewähren, gewinnen, gewöhnen*
 - *beginnen, bescheren, beschäftigen, beteiligen, bezichtigen*
 - *erbarmen, ergattern, erinnern, erklimmen, erkunden, erlauben, erläutern, erledigen, ersticken*
+- *gebären, gebühren, gedeihen, gelingen, genesen, geschehen, gewähren, gewinnen, gewöhnen*
 - *verabreden, vergessen, verletzen, verlieren, vermuten, verzeihen*
 :::
 
@@ -1345,7 +1345,7 @@ d. Der Wind verweht die Blätter.
 - ˈunter- : *binden*
 - ˈab-    : *hängen, legen, pumpen, reißen, schlagen, streichen, trennen, waschen, werfen*
 - ˈein-   : *packen, räumen, schenken, stecken*
-- ˈaus-   : *graben, pusten, reißen, spucken, ziehen*
+- ˈaus-   : *pusten, reißen, spucken, ziehen*
 - ˈzu-    : *stellen*
 - ˈauf-   : *setzen*
 - ˈan-    : *kleben, treiben, spülen*
@@ -1394,8 +1394,6 @@ d. Der Wind verweht die Blätter.
   Ich treibe die Pferde an.
 - Die Wellen spülen Muscheln auf den Strand. \
   Die Wellen spülen Muscheln an.
-- Ich grabe den Schatz aus den Boden. \
-  Ich grabe den Schatz aus.
 - Der Kommissar schüttelte den Kopf und schenkte Tee in drei Becher.^[~~DWDS~~: Die Zeit, 30.12.2014, Nr. 01.]
   Der Kommissar schenkte Tee ein.
 - Ich packe den Pullover in meinen Koffer. \
@@ -1444,8 +1442,8 @@ There is a parallel diathesis with the resultative preverbials *leer‑* and *fr
 #### Attested verbs {.unnumbered}
 
 - beˈ-  : *erben, rauben, stehlen*
-- ˈaus- : *klopfen, lecken, packen, pressen, pumpen, quetschen, räumen, rauben, schütten, trinken*
-- ˈab-  : *bürsten, schrubben, stauben, tragen, tupfen, waschen, wischen, ziehen*
+- ˈaus- : *bürsten, fegen, klopfen, kratzen, lecken, löffeln, packen, pressen, pumpen, quetschen, räumen, rauben, saugen, schaben, schütten, spülen, trinken, wischen*
+- ˈab-  : *bürsten, ernten, fegen, kratzen, schaben, schrubben, spülen, stauben, tragen, tupfen, waschen, wischen, ziehen*
 
 #### Further examples {.unnumbered}
 
@@ -1459,7 +1457,7 @@ There is a parallel diathesis with the resultative preverbials *leer‑* and *fr
   Ich wasche das Geschirr ab.
 - Ich trage die Dachziegel von dem Dach. \
   Ich trage das Dach ab.
-- Ich schrubbe den Schmutz von meiner Hand.
+- Ich schrubbe den Schmutz von meiner Hand. \
   Ich schrubbe meine Hand ab.
 - Ich pumpe das Wasser aus dem Keller. \
   Ich pumpe den Keller aus.
@@ -1499,7 +1497,6 @@ The antipassive demotion in this section always takes the preposition *mit*. The
 #### Attested verbs {.unnumbered}
 
 - beˈ-   : *hängen, liefern*
-- verˈ-  : *nageln* 
 - überˈ- : *schwemmen*
 - ˈan-   : *malen*
 
@@ -1511,8 +1508,6 @@ The antipassive demotion in this section always takes the preposition *mit*. The
   Ich male die Wand (mit Farbe) an.
 - Die Welle hat das Holz an Land geschwemmt. \
   Deutsche Exporteure überschwemmen die Welt mit Gütern.
-- Er nagelt die Bretter an die Tür.
-  Er hat die Tür (mit Brettern) vernagelt.
 
 #### *auf/mit* Preverb object exchange
 
@@ -1525,14 +1520,16 @@ The antipassive demotion in this section always takes the preposition *mit*. The
 
 #### Attested verbs {.unnumbered}
 
-- beˈ-    : (fill a container) *bauen, gießen, laden, legen, packen, schmieren, schmeißen, schütten, spritzen, streuen, werfen*
-- beˈ-    : (fill a canvas) *kleben, kleckern, kritzeln, schreiben, spannen, sprühen, streichen*
-- überˈ-  : *bauen, gießen, kleben, malen, pinseln, schütten, streichen, streuen, ziehen*
+- beˈ-    : (fill a container) *bauen, gießen, laden, legen, packen, säen, schmieren, schmeißen, schütten, spritzen, streuen, werfen*
+- beˈ-    : (fill a canvas) *drucken, kleben, kleckern, kritzeln, malen, pinseln, schreiben, spannen, sprenkeln, sprühen, stäuben, sticken, streichen, träufeln, tupfen*
+- überˈ-  : *bauen, drucken, gießen, kleben, malen, pinseln, schütten, schreiben, sprenkeln, sprühen, streichen, streuen*
 - verˈ-   : *kleben*
 - durchˈ- : *setzen*
-- ˈein-   : *werfen*
+- ˈab-    : *kleben*
+- ˈaus-   : *legen*
+- ˈein-   : *pinseln, schmieren, stäuben, werfen*
 - ˈauf-   : *gießen*
-- ˈzu-    : *bauen, drücken, kleben*
+- ˈzu-    : *bauen, drücken, kleben, kleistern, pappen, schrauben*
 
 #### Further examples {.unnumbered}
 
@@ -1574,11 +1571,15 @@ The antipassive demotion in this section always takes the preposition *mit*. The
 
 #### Attested verbs {.unnumbered}
 
-- beˈ-  : *füllen, pflanzen*
-- erˈ-  : *stechen*
-- verˈ- : *bauen, rauchen, stellen, stopfen*
-- ˈein- : *reiben*
-- ˈzu-  : *mauern, schaufeln, schütten*
+- beˈ-    : *füllen, pflanzen*
+- erˈ-    : *stechen*
+- verˈ-   : *bauen, füllen, mauern, rauchen, schmieren, schütten, stellen, stopfen*
+- überˈ-  : *füllen, laden*
+- ˈauf-   : *füllen*
+- ˈaus-   : *gießen, kleben, stopfen, streichen*
+- ˈdurch- : *mischen, weben* 
+- ˈein-   : *reiben, streuen*
+- ˈzu-    : *füllen, mauern, schaufeln, schmieren, schütten, stopfen*
 
 #### Further examples {.unnumbered}
 
@@ -1592,7 +1593,7 @@ The antipassive demotion in this section always takes the preposition *mit*. The
   Ich habe den Keller (mit Kohle) zugeschaufelt.
 - Ich stelle den Schrank im Korridor. \
   Ich verstelle den Korridor (mit dem Schrank).
-- Sie haben ein Hochhaus in der Aussicht gebaut.
+- Sie haben ein Hochhaus in der Aussicht gebaut. \
   Sie haben die Aussicht (mit einem Hochhaus) verbaut.
 - Ich rauche eine Zigarette im Schlafzimmer. \
   Früher hatte er ihr die Zimmer stets mit schlechten Zigarren verraucht.^[Attested online at <https://www.dwds.de/wb/verrauchen>, accessed 9 August 2022.] 
@@ -1610,8 +1611,9 @@ These verbs are illustrated with the diathesis between *binden* 'to tie' and *zu
 
 #### Attested verbs {.unnumbered}
 
-- verˈ- : *binden*
-- umˈ-  : *stellen, wickeln*
+- verˈ- : *binden, hüllen*
+- beˈ-  : *wickeln*
+- umˈ-  : *flechten, hüllen, stellen, wickeln*
 - ˈein- : *wickeln*
 - ˈzu-  : *binden*
 
@@ -1625,6 +1627,29 @@ These verbs are illustrated with the diathesis between *binden* 'to tie' and *zu
   Ich umwickele dich mit einem Tuch.
 - Ich wickle das Tuch um den Arm. \
   Ich wickle den Arm in dem Tuch ein.
+
+#### *vor/mit* Preverb object exchange
+
+#### Attested verbs {.unnumbered}
+
+- verˈ- : *hängen, nageln*
+- ˈzu-  : *hängen, nageln, parken, stellen, schweißen*
+
+#### Further examples {.unnumbered}
+
+- Er nagelt die Bretter vor die Tür. \
+  Er hat die Tür (mit Brettern) vernagelt.
+
+#### *über/mit* Preverb object exchange
+
+#### Attested verbs {.unnumbered}
+
+- überˈ- : *kleistern, malen, spannen, stempeln, ziehen*
+
+#### Further examples {.unnumbered}
+
+- Ich stemple einen schwarzen Balken über den Namen. \
+  Ich überstemple den Namen (mit einem schwarzen Balken).
 
 ### ~~PBJ › OBJ › ADJ~~ : [ NPA | NAp ] Preverb applicative+*von* antipassive {#sec:preverb-applicative-von-antipassive}
 
@@ -1925,16 +1950,17 @@ b. Ich lese dir ein Buch vor.
 
 ### ~~Ø › OBJ › ADJ~~ : [ NA– | NpA ] Preverb applicative+*von* antipassive {#sec:preverb-objectexchange}
 
-This alternation is an object exchange, i.e. both alternates have an accusative object, but these objects are different roles of the verb. The object from the construction with the preverb, *Zweig* 'twig' in [@next b], is a part of the object from the construction without a preverb, *Ast* 'branch' in [@next a]. Following the analysis from ??? this is a ~~parted meronym~~ alternation. In German, I propose to use the term ~~Präverb Teil/weg-Objekttausch~~. Similar diatheses are described in [@sec:prepositions-partitive-free] (without any marking) and ??? (with the resultative preverb *weg-*).
+This alternation is an object exchange, i.e. both alternates have an accusative object, but these objects are different roles of the verb. The object from the construction with the preverb, *Zweig* 'twig' in [@next b], is a part of the object from the construction without a preverb, *Ast* 'branch' in [@next a]. Following the analysis from ??? this is a ~~parted meronym~~ alternation. In German, I propose to use the term ~~Präverb Teil/weg-Objekttausch~~. Similar diatheses are described in [@sec:prepositions-partitive-free] (without any marking) and [@sec:adverbial-weg] (with the resultative preverb *weg-*).
 
 ::: ex
 - Ich breche den Ast.
-- Ich breche einen Zweig (vom Ast) ab.
+- Ich breche einen kleinen Zweig (vom Ast) ab.
 :::
 
 #### Attested Verbs {.unnumbered}
 
-- ˈab-: *brechen, schneiden, sägen, feilen, pellen*
+- ˈab-: *brechen, schälen, schneiden, sägen, feilen, pellen*
+- ˈaus-: *schneiden*
 
 #### Further examples
 
@@ -1942,19 +1968,8 @@ This alternation is an object exchange, i.e. both alternates have an accusative 
   Ich pelle die Schale (von der Kartoffel) ab.
 - Ich habe einen Balken gesägt. \
   Ich habe ein Stück (vom Balken) abgesägt.
-
-#### Notes
-
-The same alternation is also attested with the preverbs *heraus-* [@next a] and *herunter-* [@next b], but these preverbs have not yet been consistently investigated.
-
-::: ex
-- Ich schneide den Stoff. \
-  Ich schneide ein Stück aus dem Stoff heraus.
-- Er schüttelte die Zigarettenschachtel.
-  Er schüttelte eine Zigarette aus der Schachtel heraus.
-- Ich hobele das Brett. \
-  Ich hobele eine Schicht vom Brett herunter.
-:::
+- Ich schneide die Zeitung. \
+  Ich schneide einen Artikel (aus der Zeitung) aus.
 
 ### ~~ADJ › OBJ~~ : [ Np | NA ] Preverb applicative {#sec:preverb-applicative}
 
@@ -2165,6 +2180,8 @@ There are various still transparent derivations in which there is a rather stron
 
 #### *nach* Preverb applicative
 
+The diathesis takes the goal of an action, marked with the preposition *nach* and promotes the goal to an accusative object.
+
 ::: ex
 - Ich reiche nach der Flasche. 
 - Ich erreiche die Flasche nicht. 
@@ -2173,13 +2190,15 @@ There are various still transparent derivations in which there is a rather stron
 #### Attested verbs {.unnumbered}
 
 - beˈ- : *fliegen, reisen*
+- verˈ- : *graben, buddeln*
 - erˈ- : *bohren, fragen, jagen, greifen, lauschen, reichen, schauen, spähen, tasten*
 - ˈaus- : *graben*
 
 #### Further examples {.unnumbered}
 
 - Ich grabe nach dem Schatz. \
-  Ich grabe den Schatz aus.
+  Ich grabe den Schatz aus. \
+  Ich vergrabe den Schatz. \
 
 #### *über* Preverb applicative
 
@@ -2615,18 +2634,16 @@ b. Ich sehe ihm die Müdigkeit an.
 
 ### ~~ADJ › OBJ › ADJ~~ : [ NpA | NAp ] Preverb applicative+*in* antipassive {#sec:preverb-applicative-in-antipassive}
 
-The diathesis from *füllen* 'to fill' [@next a] to *einfüllen* 'to fill into' [@next b] is an example of a ~~joined meronym~~ object exchange (cf. [@sec:intro-promoted-object-exchange]). The original accusative object (*Flasche* 'bottle') is changed into an optional *in* prepositional phrase, while an optional *mit* prepositional phrase (*Schnaps* 'liquor') is changed to accusative object. Semantically, the role of new accusative object (i.e. the liquid, *Schnaps*) is always a part ("meronym") of the old object role (i.e. the container, *Flasche*). Additionally, the verb describes a process in which the meronym is connected to the holonym. So the new object in this diathesis is always a "joined" meronym'. In German I propose to call this diathesis ~~Präverb Teil/fest-Objekttausch~~ because it is an object exchange in which the new object is a part (*Teil* 'part') of original object that is connected to it (*fest* 'fixed').
+The diathesis from *füllen* 'to fill' [@next a] to *einfüllen* 'to fill into' [@next b] is an example of a ~~joined meronym~~ object exchange (cf. [@sec:intro-promoted-object-exchange]). The original accusative object (*Flasche* 'bottle') is changed into an optional *in* prepositional phrase, while an optional *mit* prepositional phrase (*Schnaps* 'liquor') is changed to accusative object. Semantically, the role of new accusative object (i.e. the liquid, *Schnaps*) is always a part ("meronym") of the old object role (i.e. the container, *Flasche*). Additionally, the verb describes a process in which the meronym is connected to the holonym. So the new object in this diathesis is always a "joined" meronym. In German I propose to call this diathesis ~~Präverb Teil/fest-Objekttausch~~ because it is an object exchange in which the new object is a part (*Teil* 'part') of original object that is connected to it (*fest* 'fixed', see also [@sec:adverbial-fest]).
 
 ::: ex
 - Er hat die Flasche (mit Schnaps) gefüllt.
 - Er hat den Schnaps (in die Flasche) eingefüllt.
 :::
 
-All examples of this diathesis have an *in* demotion. There is a bit more variation in the promotion, but not much. Most examples have a *mit/in* exchange, while just very few examples of a *für/in* exchange are attested. Both these patterns are discussed separately below.
+Almost all examples of this diathesis have an *in* demotion. There is a bit more variation in the promotion, but not much. Most examples have a *mit/in* exchange, while just very few examples with other prepositions are attested.
 
-#### *mit/in* Preverb object exchange
-
-The current *mit/in* object exchange is the reversal of the *in/mit* object exchange, discussed previously in detail in [@sec:preverb-applicative-antipassive]. There are even nice close examples. For example, the diathesis *massieren/einmassieren* is an example of the current *mit/in* exchange [@next a]. In contrast, the diathesis *reiben/einreiben* is a reversed example of an *in/mit* object exchange [@next b].
+The *mit/in* object exchange is the reversal of the *in/mit* object exchange, discussed previously in detail in [@sec:preverb-applicative-antipassive]. There are even nice close examples. For example, the diathesis *massieren/einmassieren* is an example of the current *mit/in* exchange [@next a]. In contrast, the diathesis *reiben/einreiben* is a reversed example of an *in/mit* object exchange [@next b], cf. [@sec:preverb-applicative-antipassive].
 
 ::: ex
 - Ich habe den Muskel mit einer Salbe massiert. \
@@ -2635,37 +2652,16 @@ The current *mit/in* object exchange is the reversal of the *in/mit* object exch
   Ich habe den Muskel mit einer Salbe eingerieben.
 :::
 
-#### Attested verbs {.unnumbered}
-
-- beˈ-   : *schreiben*
-- verˈ-  : *bauen, backen, heizen*
-- ˈein-  : *füllen, massieren*
-- ˈab-   : *füllen*
-- ˈein-  : *schließen*
-
-#### Further examples {.unnumbered}
-
-- Ich schreibe eine Postkarte (mit meinen Erlebnissen). \
-  Ich beschreibe meine Erlebnisse (auf einer Postkarte).
-- Ich baue ein Haus (mit Steinen). \
-  Ich verbaue die Steine (in dem Haus).
-- Ich backe einen Kuchen (mit einem Kilo Mehl). \
-  Ich verbacke ein Kilo Mehl (in dem Kuchen).
-- Ich heize die Wohnung (mit Kohle). \
-  Ich verheize alle Kohle (in der Wohnung).
-- Ich fülle die Flaschen (mit Milch). \
-  Ich fülle die Milch (in Flaschen) ab.
-
-#### Notes {.unnumbered}
-
-The diathesis from *schließen* 'to close' [@next a] to *einschließen* 'to close away' [@next b] introduces a new accusative object (*Schmuck* 'jewellery') and turns the original accusative (*Safe* 'safe') into an optional prepositional phrase. However, the special characteristic of this diathesis is that the new accusative object (*Schmuck*) is impossible to express with the non-prefixed verb *schließen*.
+The diathesis from *schließen* 'to close' to *einschließen* 'to close away' [@next a] introduces a new accusative object (*Schmuck* 'jewellery') and turns the original accusative (*Safe* 'safe') into an optional prepositional phrase. However, the special characteristic of this diathesis is that the new accusative object (*Schmuck*) is impossible to express with the non-prefixed verb *schließen*. The same appears to be the case with the alternation between *kneten* 'to knead' and *einkneten* 'to knead into' [@next b] and various other verbs.
 
 ::: ex
-a. Ich schließe den Safe.
-b. Ich schließe den Schmuck (in den Safe) ein.
+- Ich schließe den Safe. \
+  Ich schließe den Schmuck (in den Safe) ein.
+- Ich knete den Teig. \
+  Ich knete die Rosinen (in den Teig) ein.
 :::
 
-#### *für/in* Preverb object exchange
+The relation between the preverbal *begraben* 'to bury' and *eingraben* 'to plant' to their non-preverbal counterpart *graben* 'to dig' appears to be a special kind of diathesis using the preposition *für*.
 
 ::: ex
 - Ich grabe ein Loch (für meinen Hund).
@@ -2674,14 +2670,36 @@ b. Ich schließe den Schmuck (in den Safe) ein.
 
 #### Attested verbs {.unnumbered}
 
-- beˈ-  : *graben*
-- verˈ- : *graben, buddeln*
-- ˈein- : *graben*
+**mit/in**
+
+- beˈ-   : *schreiben*
+- verˈ-  : *bauen, backen, heizen, kochen, spinnen, stricken*
+- ˈein-  : *backen, bauen, füllen, gravieren, massieren, mischen, prägen, weben*
+- ˈab-   : *füllen*
+
+**für/in**
+
+- beˈ-   : *graben*
+- ˈein-  : *graben*
+
+**ø/in**
+
+- ˈein-  : *flechten, fräsen, kneten, montieren, nähen, rühren, stanzen, sticken, schließen*
 
 #### Further examples {.unnumbered}
 
-- Ich grabe/buddele ein Loch (für den Schatz). \
-  Ich vergrabe/verbuddele den Schatz (im Loch).
+- Ich schreibe ein Buch (mit meinen Erlebnissen). \
+  Ich beschreibe meine Erlebnisse (in einem Buch).
+- Ich baue ein Haus (mit Steinen). \
+  Ich verbaue die Steine (in dem Haus).
+- Er backt einen Kuchen (mit medizinisches Cannabis). \
+  Er verbackt das medizinische Cannabis in einem Kuchen.^[~~DWDS~~: Frankfurter Allgemeine Zeitung, 15.09.2017.]
+- Ich backe einen Kuchen (mit Rosinen). \
+  Ich backe die Rosinen (in den Kuchen) ein.
+- Ich heize die Wohnung (mit Kohle). \
+  Ich verheize alle Kohle (in der Wohnung).
+- Ich fülle die Flaschen (mit Milch). \
+  Ich fülle die Milch (in Flaschen) ab.
 - Ich grabe ein Loch (für den Baum). \
   Ich grabe den Baum (ins Erdreich) ein.
 

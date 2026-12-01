@@ -2146,8 +2146,8 @@ c. Ich schneide ein Loch in dem Blatt.
 
 #### Attested verbs {.unnumbered}
 
-- cleaning: *bügeln, bürsten, filtern, kämmen, polieren, putzen, reiben, schrubben, spülen, waschen, wischen*
-- dissection: *brechen, hacken, lesen (aussortieren), quetschen, rupfen, sägen, schneiden, sieben*
+- cleaning: *bügeln, bürsten, fegen, filtern, kämmen, polieren, putzen, reiben, saugen, schrubben, spülen, waschen, wischen*
+- dissection: *brechen, hacken, hobeln, lesen (aussortieren), quetschen, rupfen, sägen, schaben, schälen, schneiden, sieben, zupfen*
 
 #### Further examples {.unnumbered}
 
@@ -2188,8 +2188,8 @@ This diathesis is closely related to a similar diathesis with preverbs (see [@se
 
 #### Attested verbs {.unnumbered}
 
-- Attachment: *kitten, kleben, leimen, nähen*
-- Insertion: *brechen, hacken, sägen, schneiden*
+- Attachment: *kitten, kleben, leimen, löten, montieren, nähen*
+- Insertion: *bohren, brechen, gravieren, hacken, sägen, schneiden, stanzen*
 
 #### Further examples {.unnumbered}
 
