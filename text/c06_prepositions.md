@@ -2204,6 +2204,30 @@ This diathesis is closely related to a similar diathesis with preverbs (see [@se
 - Er hackt das Holz. \
   Er hackt ein Loch in das Eis.
 
+### ~~ADJ › OBJ › PBJ~~ : [ NAp | NLA ] *in* Partitive separated object {#sec:prepositions-in-partitive-free}
+
+#### Attested Verbs {.unnumbered}
+
+- *brechen, hacken, hobeln, schneiden, sägen*
+
+### ~~ADJ › OBJ › PBJ~~ : [ NAp | NLA ] *mit* Partitive joined object {#sec:prepositions-mit-partitive-fixed}
+
+"füllen/verteilen" fill/spread
+
+#### Attested Verbs {.unnumbered}
+
+- auf (spread): *gießen, schmieren, streichen*
+- in (fill): *füllen, packen, stopfen*
+
+#### Notes {.unnumbered}
+
+The verb *stopfen* 'to darn' shows the same syntactic alternation as the other verbs in this class, though semantically the relation between the part (*Loch*) and the whole (*Strumpf*) is different, as the verb *stopfen* describes the action of filling the whole, instead of inserting a hole into it.
+
+::: ex
+- Ich stopfe den Strumpf.
+- Ich stopfe ein Loch in den Strumpf.
+:::
+
 ### ~~ADJ › OBJ~~ : [ NAp | NAD ] Beneficiary dative {#sec:prepositions-benefactive-dative}
 
 The alternation of a dative with a *für* prepositional phrase is very widespread [@next a,b]. It can be used with verbs that can be performed on behalf of somebody else (i.e. a ~~beneficiary~~, sometimes called ~~dativus commodi~~). In German grammar it is sometimes referred to as a "free dative" because it can be easily dropped completely. However, a more precise term in German would be ~~Benefaktivdativ~~. As Eisenberg [-@eisenberg2006a: 298] remarks, such datives are widespread, but cannot be used with all verbs and are thus a phenomenon that can be used for the sub-classification of verbs. Also note that this diathesis should be strongly differentiated from other "free datives", specifically possessor datives (see especially [@sec:case-possessor-accusative-to-dative; but also @sec:prepositions-possessor-of-location-to-dative-experiencer]) 
